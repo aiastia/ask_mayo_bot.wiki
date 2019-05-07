@@ -18,11 +18,17 @@ http://t.me/ask_mayo_bot
 注册一个 Heroku 账号，下载好 Heroku CLI，在面板创建一个应用，选择 PHP（好像也没选项？）。
 
 $ git clone https://github.com/mayocream/ask_mayo_bot
+
 $ cd ask_mayo_bot
+
 $ heroku login
+
 $ heroku git:clone -a <Heroku 应用 ID>
+
 $ git add .
+
 $ git commit -am init
+
 $ git push heroku master
 
 添加变量
